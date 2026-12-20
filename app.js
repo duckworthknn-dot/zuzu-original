@@ -1,23 +1,83 @@
 (() => {
-  const products = window.ZUZU_PRODUCTS || [];
-  const grid = document.getElementById('productGrid');
-  const tabs = [...document.querySelectorAll('.tab')];
-  const banner = document.getElementById('collectionBanner');
-  const names = {all:['THE ZUZU EDIT','Pieces with presence.','Explore the collection'],ladies:['THE LADIES EDIT','Elegance, your way.','Discover the ladies collection'],men:['THE MENS EDIT','A sharper point of view.','Discover the men’s collection'],shoes:['THE FOOTWEAR EDIT','Every step, considered.','Discover the shoe collection'],accessories:['THE FINISHING TOUCH','Details make the look.','Discover the accessories collection']};
+  'use strict';
+  const menuButton = document.getElementById('menuBtn');
+  const nav = document.getElementById('navlinks');
+  const filters = [...document.querySelectorAll('.filter')];
+  const cards = [...document.querySelectorAll('.product')];
+  const categoryCards = [...document.querySelectorAll('[data-jump]')];
+  const note = document.getElementById('collectionNote');
+  const shop = document.getElementById('shop');
   const phone = '233554496613';
-  function render(category='all') {
-    const shown = category === 'all' ? products : products.filter(p => p.category === category);
-    grid.innerHTML = shown.map((p,i) => `<article class="product-card"><div class="product-image-wrap"><img src="${p.image}" alt="${p.name}" loading="lazy" decoding="async"><span class="product-number">${String(i+1).padStart(2,'0')} / ${String(shown.length).padStart(2,'0')}</span></div><div class="product-info"><div><h3>${p.name}</h3><div class="product-category">${p.category}</div></div><button class="enquire" type="button" data-product="${p.id}">ENQUIRE ↗</button></div></article>`).join('');
-    const n=names[category]; banner.innerHTML=`<span class="banner-kicker">${n[0]}</span><span class="banner-title">${n[1]}</span><span class="banner-desc">${n[2]}</span>`;
-    tabs.forEach(t=>{const active=t.dataset.category===category;t.classList.toggle('active',active);t.setAttribute('aria-selected',String(active));});
+  const labels = {
+    All: 'all collections',
+    Ladies: 'ladies’ fashion',
+    Men: 'men’s style',
+    Shoes: 'footwear',
+    Accessories: 'accessories'
+  };
+  const slugs = { All: 'shop', Ladies: 'ladies', Men: 'men', Shoes: 'footwear', Accessories: 'accessories' };
+  const slugToCategory = { shop: 'All', ladies: 'Ladies', men: 'Men', footwear: 'Shoes', accessories: 'Accessories' };
+
+  function applyFilter(category, updateHash = true, scroll = false) {
+    if (!labels[category]) category = 'All';
+    let visible = 0;
+    cards.forEach(card => {
+      const show = category === 'All' || card.dataset.category === category;
+      card.hidden = !show;
+      card.setAttribute('aria-hidden', String(!show));
+      if (show) visible += 1;
+    });
+    filters.forEach(button => {
+      const active = button.dataset.filter === category;
+      button.classList.toggle('active', active);
+      button.setAttribute('aria-pressed', String(active));
+    });
+    if (note) {
+      note.textContent = category === 'All'
+        ? `Showing all ${visible} catalogue photographs. Select a category to narrow your view.`
+        : `Showing ${visible} ${labels[category]} ${visible === 1 ? 'photograph' : 'photographs'}. Contact us to confirm availability.`;
+    }
+    if (updateHash && window.location.hash !== `#${slugs[category]}`) {
+      history.replaceState(null, '', `#${slugs[category]}`);
+    }
+    if (scroll && shop) shop.scrollIntoView({ behavior: 'smooth', block: 'start' });
   }
-  tabs.forEach(tab=>tab.addEventListener('click',()=>render(tab.dataset.category)));
-  grid.addEventListener('click',e=>{const btn=e.target.closest('[data-product]');if(!btn)return;const p=products.find(x=>x.id===btn.dataset.product);if(!p)return;const message=`Hello Zuzu’s Originals, I’m interested in the ${p.name}. Please share more details and availability.`;window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,'_blank','noopener,noreferrer');});
-  const menu=document.querySelector('.menu-toggle'),nav=document.getElementById('mainNav');
-  menu.addEventListener('click',()=>{const open=nav.classList.toggle('open');menu.setAttribute('aria-expanded',String(open));menu.textContent=open?'×':'☰';});
-  nav.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{nav.classList.remove('open');menu.setAttribute('aria-expanded','false');menu.textContent='☰';}));
-  document.getElementById('year').textContent=new Date().getFullYear();
-  render();
-  // Fail-safe: replace any unavailable local product asset with its own bundled SVG artwork.
-  grid.addEventListener('error',e=>{if(e.target.tagName==='IMG'&&!e.target.dataset.fallback){e.target.dataset.fallback='1';e.target.src='assets/images/about-editorial.svg';}},true);
+
+  filters.forEach(button => button.addEventListener('click', () => applyFilter(button.dataset.filter, true, false)));
+  categoryCards.forEach(link => link.addEventListener('click', event => {
+    event.preventDefault();
+    applyFilter(link.dataset.jump, true, true);
+  }));
+
+  function applyHash() {
+    const slug = window.location.hash.replace(/^#/, '').split(/[?&/]/)[0].toLowerCase();
+    applyFilter(slugToCategory[slug] || 'All', false, false);
+  }
+  window.addEventListener('hashchange', applyHash);
+  applyHash();
+
+  document.querySelectorAll('.enquire[data-item]').forEach(button => {
+    button.addEventListener('click', () => {
+      const item = button.dataset.item || 'a catalogue item';
+      const inspiration = button.dataset.kind === 'inspiration';
+      const subject = inspiration ? `a style similar to ${item}` : item;
+      const message = `Hello Zuzu’s Originals, I’m interested in ${subject}. Please confirm current availability, sizes or colour options, price and delivery arrangements to my location.`;
+      window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`, '_blank', 'noopener,noreferrer');
+    });
+  });
+
+  if (menuButton && nav) {
+    menuButton.addEventListener('click', () => {
+      const open = nav.classList.toggle('open');
+      menuButton.setAttribute('aria-expanded', String(open));
+      menuButton.textContent = open ? '×' : '☰';
+    });
+    nav.querySelectorAll('a').forEach(link => link.addEventListener('click', () => {
+      nav.classList.remove('open');
+      menuButton.setAttribute('aria-expanded', 'false');
+      menuButton.textContent = '☰';
+    }));
+  }
+  const year = document.getElementById('year');
+  if (year) year.textContent = new Date().getFullYear();
 })();
