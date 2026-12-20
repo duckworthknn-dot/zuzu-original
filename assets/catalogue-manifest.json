@@ -1,0 +1,511 @@
+{
+  "business_photos": 48,
+  "illustrative_mens_style_photos": 15,
+  "products_total": 71,
+  "categories": {
+    "Ladies": 15,
+    "Men": 15,
+    "Shoes": 34,
+    "Accessories": 7
+  },
+  "images": [
+    {
+      "file": "mens-black-loafers-01.webp",
+      "category": "Shoes",
+      "title": "Men’s black leather-look loafers",
+      "kind": "store",
+      "alt": "Men’s black leather-look loafers"
+    },
+    {
+      "file": "mens-black-loafers-02.webp",
+      "category": "Shoes",
+      "title": "Polished black men’s loafers",
+      "kind": "store",
+      "alt": "Pair of polished black men’s loafers"
+    },
+    {
+      "file": "mens-loafers-03.webp",
+      "category": "Shoes",
+      "title": "Black slip-on loafers",
+      "kind": "store",
+      "alt": "Black slip-on loafers displayed as a footwear pair"
+    },
+    {
+      "file": "mens-formal-loafers-04.webp",
+      "category": "Shoes",
+      "title": "Formal black loafers",
+      "kind": "store",
+      "alt": "Men’s formal black loafers with a presentation box"
+    },
+    {
+      "file": "mens-loafers-05.webp",
+      "category": "Shoes",
+      "title": "Dark casual loafers",
+      "kind": "store",
+      "alt": "Men’s dark casual loafers"
+    },
+    {
+      "file": "patterned-handbag-01.webp",
+      "category": "Accessories",
+      "title": "Patterned structured handbag",
+      "kind": "store",
+      "alt": "Structured patterned handbag in a neutral tone"
+    },
+    {
+      "file": "brown-handbag-02.webp",
+      "category": "Accessories",
+      "title": "Brown structured handbag",
+      "kind": "store",
+      "alt": "Brown structured handbag with top handles"
+    },
+    {
+      "file": "colourful-handbags-03.webp",
+      "category": "Accessories",
+      "title": "Colourful handbag selection",
+      "kind": "store",
+      "alt": "Selection of colourful handbags displayed together"
+    },
+    {
+      "file": "handbag-display-04.webp",
+      "category": "Accessories",
+      "title": "Assorted handbag display",
+      "kind": "store",
+      "alt": "Assorted handbags displayed on boutique shelves"
+    },
+    {
+      "file": "ladies-strappy-heels-01.webp",
+      "category": "Shoes",
+      "title": "Women’s strappy heels",
+      "kind": "store",
+      "alt": "Women’s strappy high-heel sandals in several colours"
+    },
+    {
+      "file": "ladies-heels-display-02.webp",
+      "category": "Shoes",
+      "title": "Women’s heels display",
+      "kind": "store",
+      "alt": "Women’s high-heel shoes displayed in several colours"
+    },
+    {
+      "file": "red-ladies-dress-01.webp",
+      "category": "Ladies",
+      "title": "Red ladies’ dress",
+      "kind": "store",
+      "alt": "Woman wearing an elegant red short-sleeved dress"
+    },
+    {
+      "file": "pink-ladies-dress-02.webp",
+      "category": "Ladies",
+      "title": "Pink ladies’ dress",
+      "kind": "store",
+      "alt": "Woman wearing a flowing pink formal dress"
+    },
+    {
+      "file": "brown-ladies-outfit-03.webp",
+      "category": "Ladies",
+      "title": "Brown ladies’ outfit",
+      "kind": "store",
+      "alt": "Woman wearing a coordinated brown outfit"
+    },
+    {
+      "file": "orange-ladies-dress-04.webp",
+      "category": "Ladies",
+      "title": "Orange patterned dress",
+      "kind": "store",
+      "alt": "Woman wearing an orange patterned dress"
+    },
+    {
+      "file": "white-ladies-dress-05.webp",
+      "category": "Ladies",
+      "title": "White ladies’ dress",
+      "kind": "store",
+      "alt": "Woman wearing a white short dress"
+    },
+    {
+      "file": "navy-ladies-dress-06.webp",
+      "category": "Ladies",
+      "title": "Navy blue ladies’ dress",
+      "kind": "store",
+      "alt": "Woman wearing a navy blue long dress"
+    },
+    {
+      "file": "lime-ladies-dress-07.webp",
+      "category": "Ladies",
+      "title": "Light green ladies’ dress",
+      "kind": "store",
+      "alt": "Woman wearing a light green flowing dress"
+    },
+    {
+      "file": "ladies-sandals-promo-01.webp",
+      "category": "Shoes",
+      "title": "Decorative ladies’ sandals",
+      "kind": "store",
+      "alt": "Decorative women’s sandals shown in Zuzu’s Originals promotional photography"
+    },
+    {
+      "file": "ladies-sandals-promo-02.webp",
+      "category": "Shoes",
+      "title": "Colourful decorative sandals",
+      "kind": "store",
+      "alt": "Pair of colourful decorative ladies’ sandals in promotional photography"
+    },
+    {
+      "file": "ladies-sandals-promo-03.webp",
+      "category": "Shoes",
+      "title": "Ladies’ decorative sandals",
+      "kind": "store",
+      "alt": "Decorative ladies’ sandals displayed on a branded background"
+    },
+    {
+      "file": "ladies-slippers-01.webp",
+      "category": "Shoes",
+      "title": "Embellished ladies’ slippers",
+      "kind": "store",
+      "alt": "Pair of women’s embellished flat slippers"
+    },
+    {
+      "file": "ladies-slippers-promo-02.webp",
+      "category": "Shoes",
+      "title": "Embellished ladies’ slippers",
+      "kind": "store",
+      "alt": "Women’s embellished slippers shown in promotional photography"
+    },
+    {
+      "file": "ladies-slippers-03.webp",
+      "category": "Shoes",
+      "title": "Tan decorative flat sandals",
+      "kind": "store",
+      "alt": "Pair of tan women’s flat sandals with decorative detailing"
+    },
+    {
+      "file": "ladies-slippers-04.webp",
+      "category": "Shoes",
+      "title": "Decorative ladies’ flat sandals",
+      "kind": "store",
+      "alt": "Pair of women’s decorative flat sandals viewed from above"
+    },
+    {
+      "file": "brown-sandals-01.webp",
+      "category": "Shoes",
+      "title": "Brown cross-strap sandals",
+      "kind": "store",
+      "alt": "Pair of brown cross-strap sandals"
+    },
+    {
+      "file": "brown-sandals-02.webp",
+      "category": "Shoes",
+      "title": "Brown casual sandals",
+      "kind": "store",
+      "alt": "Brown casual sandals displayed on a neutral background"
+    },
+    {
+      "file": "black-slide-sandals-01.webp",
+      "category": "Shoes",
+      "title": "Black and white slide sandals",
+      "kind": "store",
+      "alt": "Black and white women’s slide sandals"
+    },
+    {
+      "file": "colourful-sandals-01.webp",
+      "category": "Shoes",
+      "title": "Men’s cross-strap sandals",
+      "kind": "store",
+      "alt": "Men’s cross-strap sandals"
+    },
+    {
+      "file": "blue-white-slides-01.webp",
+      "category": "Shoes",
+      "title": "Navy and white slide sandals",
+      "kind": "store",
+      "alt": "Pair of navy and white slide sandals"
+    },
+    {
+      "file": "black-slide-sandals-02.webp",
+      "category": "Shoes",
+      "title": "Black decorative slide sandals",
+      "kind": "store",
+      "alt": "Black slide sandals with decorative strap detail"
+    },
+    {
+      "file": "blue-strap-sandals-01.webp",
+      "category": "Shoes",
+      "title": "Blue strap sandals",
+      "kind": "store",
+      "alt": "Blue women’s sandals with decorative straps"
+    },
+    {
+      "file": "tan-strap-sandals-01.webp",
+      "category": "Shoes",
+      "title": "Tan strap sandals",
+      "kind": "store",
+      "alt": "Tan women’s sandals with decorative straps"
+    },
+    {
+      "file": "dark-slide-sandals-01.webp",
+      "category": "Shoes",
+      "title": "Dark decorative slide sandals",
+      "kind": "store",
+      "alt": "Dark women’s slide sandals with a decorative upper"
+    },
+    {
+      "file": "mens-smart-casual-navy.webp",
+      "category": "Men",
+      "title": "Men’s navy smart-casual shirt and beige trousers",
+      "kind": "inspiration",
+      "alt": "Man wearing a navy short-sleeved shirt with beige trousers"
+    },
+    {
+      "file": "mens-white-smart-shirt.webp",
+      "category": "Men",
+      "title": "Men’s white smart shirt",
+      "kind": "inspiration",
+      "alt": "Man wearing a white long-sleeved shirt with dark trousers"
+    },
+    {
+      "file": "mens-black-polo-look.webp",
+      "category": "Men",
+      "title": "Men’s black polo outfit",
+      "kind": "inspiration",
+      "alt": "Man wearing a black polo shirt with beige trousers"
+    },
+    {
+      "file": "mens-patterned-shirt.webp",
+      "category": "Men",
+      "title": "Men’s patterned navy shirt",
+      "kind": "inspiration",
+      "alt": "Man wearing a navy patterned short-sleeved shirt"
+    },
+    {
+      "file": "mens-tan-loafers-new.webp",
+      "category": "Shoes",
+      "title": "Men’s tan casual loafers",
+      "kind": "store",
+      "alt": "Men’s tan casual loafers"
+    },
+    {
+      "file": "mens-brown-loafers-new.webp",
+      "category": "Shoes",
+      "title": "Men’s brown suede loafers",
+      "kind": "store",
+      "alt": "Men’s brown suede loafers"
+    },
+    {
+      "file": "mens-white-strap-slides-new.webp",
+      "category": "Shoes",
+      "title": "Men’s white strap slides",
+      "kind": "store",
+      "alt": "Men’s white strap slides"
+    },
+    {
+      "file": "mens-olive-double-strap-slides-new.webp",
+      "category": "Shoes",
+      "title": "Men’s olive double-strap slides",
+      "kind": "store",
+      "alt": "Men’s olive double-strap slides"
+    },
+    {
+      "file": "mens-brown-slide-sandals-new.webp",
+      "category": "Shoes",
+      "title": "Men’s brown slide sandals",
+      "kind": "store",
+      "alt": "Men’s brown slide sandals"
+    },
+    {
+      "file": "mens-black-slide-sandals-new.webp",
+      "category": "Shoes",
+      "title": "Men’s black slide sandals",
+      "kind": "store",
+      "alt": "Men’s black slide sandals"
+    },
+    {
+      "file": "mens-brown-strap-sandals-new.webp",
+      "category": "Shoes",
+      "title": "Men’s brown strap sandals",
+      "kind": "store",
+      "alt": "Men’s brown strap sandals"
+    },
+    {
+      "file": "ladies-silver-evening-heels-new.webp",
+      "category": "Shoes",
+      "title": "Silver evening heels",
+      "kind": "store",
+      "alt": "Silver evening heels"
+    },
+    {
+      "file": "ladies-black-mini-heels-new.webp",
+      "category": "Shoes",
+      "title": "Black mini heels",
+      "kind": "store",
+      "alt": "Black mini heels"
+    },
+    {
+      "file": "ladies-brown-embellished-slides-new.webp",
+      "category": "Shoes",
+      "title": "Brown embellished ladies’ slides",
+      "kind": "store",
+      "alt": "Brown embellished ladies’ slides"
+    },
+    {
+      "file": "ladies-red-pointed-heels-new.webp",
+      "category": "Shoes",
+      "title": "Red pointed heels",
+      "kind": "store",
+      "alt": "Red pointed heels"
+    },
+    {
+      "file": "blue-structured-handbag-new.webp",
+      "category": "Accessories",
+      "title": "Blue structured handbag",
+      "kind": "store",
+      "alt": "Blue structured handbag"
+    },
+    {
+      "file": "tan-structured-handbag-new.webp",
+      "category": "Accessories",
+      "title": "Tan structured handbag",
+      "kind": "store",
+      "alt": "Tan structured handbag"
+    },
+    {
+      "file": "cream-structured-handbag-new.webp",
+      "category": "Accessories",
+      "title": "Cream structured handbag",
+      "kind": "store",
+      "alt": "Cream structured handbag"
+    },
+    {
+      "file": "mens-style-inspiration-01.webp",
+      "category": "Men",
+      "title": "Navy shirt and tailored chinos",
+      "kind": "inspiration",
+      "alt": "Men’s navy shirt and tailored chinos style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-02.webp",
+      "category": "Men",
+      "title": "White shirt and dark trousers",
+      "kind": "inspiration",
+      "alt": "Men’s white shirt and dark trousers style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-03.webp",
+      "category": "Men",
+      "title": "Patterned short-sleeve shirt look",
+      "kind": "inspiration",
+      "alt": "Men’s patterned short-sleeve shirt look style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-04.webp",
+      "category": "Men",
+      "title": "Black polo and beige chinos",
+      "kind": "inspiration",
+      "alt": "Men’s black polo and beige chinos style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-05.webp",
+      "category": "Men",
+      "title": "Sky-blue shirt smart-casual look",
+      "kind": "inspiration",
+      "alt": "Men’s sky-blue shirt smart-casual look style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-06.webp",
+      "category": "Men",
+      "title": "Cream knit polo outfit",
+      "kind": "inspiration",
+      "alt": "Men’s cream knit polo outfit style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-07.webp",
+      "category": "Men",
+      "title": "Olive overshirt and dark denim",
+      "kind": "inspiration",
+      "alt": "Men’s olive overshirt and dark denim style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-08.webp",
+      "category": "Men",
+      "title": "Burgundy shirt and beige trousers",
+      "kind": "inspiration",
+      "alt": "Men’s burgundy shirt and beige trousers style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-09.webp",
+      "category": "Men",
+      "title": "Black tee and dark denim",
+      "kind": "inspiration",
+      "alt": "Men’s black tee and dark denim style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-10.webp",
+      "category": "Men",
+      "title": "Grey shirt and navy trousers",
+      "kind": "inspiration",
+      "alt": "Men’s grey shirt and navy trousers style inspiration"
+    },
+    {
+      "file": "mens-style-inspiration-11.webp",
+      "category": "Men",
+      "title": "Tan overshirt and dark jeans",
+      "kind": "inspiration",
+      "alt": "Men’s tan overshirt and dark jeans style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-01.webp",
+      "category": "Ladies",
+      "title": "Royal-blue belted dress",
+      "kind": "inspiration",
+      "alt": "Ladies’ royal-blue belted dress style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-02.webp",
+      "category": "Ladies",
+      "title": "Red wrap-style dress",
+      "kind": "inspiration",
+      "alt": "Ladies’ red wrap-style dress style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-03.webp",
+      "category": "Ladies",
+      "title": "Floral occasion dress",
+      "kind": "inspiration",
+      "alt": "Ladies’ floral occasion dress style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-04.webp",
+      "category": "Ladies",
+      "title": "Emerald co-ord outfit",
+      "kind": "inspiration",
+      "alt": "Ladies’ emerald co-ord outfit style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-05.webp",
+      "category": "Ladies",
+      "title": "Pink blouse and tailored trousers",
+      "kind": "inspiration",
+      "alt": "Ladies’ pink blouse and tailored trousers style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-06.webp",
+      "category": "Ladies",
+      "title": "Black evening dress",
+      "kind": "inspiration",
+      "alt": "Ladies’ black evening dress style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-07.webp",
+      "category": "Ladies",
+      "title": "Mustard blouse and ivory trousers",
+      "kind": "inspiration",
+      "alt": "Ladies’ mustard blouse and ivory trousers style inspiration"
+    },
+    {
+      "file": "ladies-style-inspiration-08.webp",
+      "category": "Ladies",
+      "title": "White shirt and blue denim look",
+      "kind": "inspiration",
+      "alt": "Ladies’ white shirt and blue denim look style inspiration"
+    }
+  ],
+  "illustrative_ladies_style_photos": 8
+}
